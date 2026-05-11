@@ -1,0 +1,14 @@
+--- SERVERE WARNING (<=320ms) ---
+SRV_ALBA_01 (320ms)
+SRV_BBU_02 (290ms)
+SRV_CLUJ_01 (315ms)
+SRV_ALBA_02 (295ms)
+SRV_CLUJ_01 (305ms)
+SRV_BBU_02 (285ms)
+SRV_CLUJ_01 (320ms)
+SRV_ALBA_01 (310ms)
+SRV_ALBA_01 (290ms)
+
+--- CONCLUZII ---
+Media: 1146.76 ms
+ALERT?: Laten?? critic? detectat?!
